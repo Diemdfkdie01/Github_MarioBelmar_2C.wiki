@@ -1,7 +1,6 @@
 Welcome to the Github_MarioBelmar_2C wiki!
 # Blizzard Entertainment
 ![](https://steemitimages.com/640x0/https://eu.battle.net/forums/static/images/game-logos/game-logo-wow.png)
-## World of Warcraft
 
 | Expansión     | Año       |
 | ------------- |:-------------:|
