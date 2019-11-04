@@ -37,12 +37,12 @@ Arenas de combate y PvP: podrás realizar duelos de amistad o incluso a muerte c
 
 | Expansión     | Año       |
 | ------------- |:-------------:|
-| The Burning Crusade     | 16 de enero de 2007 |
-| Wrath of the Lich King    | 13 de noviembre de 2008    |
-| Cataclysm |  7 de diciembre de 2010      | 
-| Mists of Pandaria  |  25 de septiembre de 2012    |
-| Warlords of Draenor |  13 de noviembre de 2014     |
-| Legion |  30 de agosto de 2016    |
-| Battle for Azeroth |  14 de agosto de 2018   |
+|![](https://gamepedia.cursecdn.com/es_wowpedia/0/0e/Bc_icon.gif?version=9b7b5eda4efa032805ed81aca148a32e) The Burning Crusade     | 16 de enero de 2007 |
+|![](https://gamepedia.cursecdn.com/es_wowpedia/0/08/Wrath-Logo-Small.PNG?version=1c1483ad229d8aaa1376db0fb8835e56) Wrath of the Lich King    | 13 de noviembre de 2008    |
+|![](https://gamepedia.cursecdn.com/wowpedia/e/ef/Cata-Logo-Small.png?version=41496798f736b83be03eec14da79e358) Cataclysm |  7 de diciembre de 2010      | 
+|![](https://gamepedia.cursecdn.com/es_wowpedia/7/7c/Mop-Logo-Small.png?version=fb6917eb0be791f287365230e753b6ea) Mists of Pandaria  |  25 de septiembre de 2012    |
+|![](https://gamepedia.cursecdn.com/es_wowpedia/7/71/WoD-Logo-Small.png?version=bce5036d26423f9ff27e9069bef0409c) Warlords of Draenor |  13 de noviembre de 2014     |
+|![](https://gamepedia.cursecdn.com/wowpedia/f/fd/Legion-Logo-Small.png?version=d15b26d5a22382dcc8a2678f0ca9aa6c) Legion |  30 de agosto de 2016    |
+|https://gamepedia.cursecdn.com/wowpedia/c/c1/BattleForAzeroth-Logo-Small.png?version=0ad71e50d78b138daf44cda1cbd5db0a Battle for Azeroth |  14 de agosto de 2018   |
 
 [Pagina siguiente](Facciones)
