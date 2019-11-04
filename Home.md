@@ -7,3 +7,7 @@ Welcome to the Github_MarioBelmar_2C wiki!
 | The Burning Crusade     | 16 de enero de 2007 |
 | Wrath of the Lich King    | 13 de noviembre de 2008    |
 | Cataclysm |  7 de diciembre de 2010      | 
+| Mists of Pandaria  |  25 de septiembre de 2012    |
+| Warlords of Draenor |  13 de noviembre de 2014     |
+| Legion |  30 de agosto de 2016    |
+| Battle for Azeroth |  14 de agosto de 2018   |
