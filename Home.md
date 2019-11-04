@@ -45,4 +45,4 @@ Arenas de combate y PvP: podrás realizar duelos de amistad o incluso a muerte c
 | Legion |  30 de agosto de 2016    |
 | Battle for Azeroth |  14 de agosto de 2018   |
 
-[Pagina siguiente}(Second)
+[Pagina siguiente](Second)
