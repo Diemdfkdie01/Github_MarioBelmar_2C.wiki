@@ -25,6 +25,8 @@ Arenas de combate y PvP: podrás realizar duelos de amistad o incluso a muerte c
 
 
 
+## Orden de las expansiones
+
 | Expansión     | Año       |
 | ------------- |:-------------:|
 | The Burning Crusade     | 16 de enero de 2007 |
