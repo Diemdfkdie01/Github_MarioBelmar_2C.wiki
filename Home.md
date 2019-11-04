@@ -11,6 +11,19 @@ Para la elección de clase debes tener en cuenta tu estilo de juego o cómo dese
 ![](https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/styles/855/public/media/image/2017/04/world-warcraft-personaje.jpg?itok=xl_SClLz)
 
 
+## Modos de juego
+Exploración: es el modo de juego principal y al que te vas a dedicar en las primeras semanas de juego. De lo que se trata es de andar e ir descubriendo mapa mientras resuelves misiones. Así que dedícate a familiarizarte con los controles, a entender las mecánicas, a subir de nivel y de amasar todo el oro posible.
+
+Mazmorras: se trata de una misión cerrada pensada para grupos de cinco usuarios. No entres sólo porque los monstruos van a tener nivel élite y vas a durar muy poco. Este modo está pensado para hacerlo en grupo de cinco personas. El juego pone a disposición un buscador de mazmorras con todo tipo de usuarios, así que nunca te vas a quedar sin superar las que te encuentres ya que podrás unirte a usuarios aleatorios en mazmorras concretas.
+
+![](https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/styles/855/public/media/image/2017/04/world-warcraft_0.jpg?itok=g9HbGM6_)
+
+Bandas: es casi lo mismo que las mazmorras pero en misiones mucho más complicadas y con grupos de muchos más miembros. De momento no te interesa porque es sólo para niveles muy avanzados del personaje.
+
+Arenas de combate y PvP: podrás realizar duelos de amistad o incluso a muerte con cualquier usuario para conseguir puntos de honor y así desbloquear habilidades exclusivas para tu personaje.
+
+
+
 
 | Expansión     | Año       |
 | ------------- |:-------------:|
