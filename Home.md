@@ -1,4 +1,3 @@
-![](https://s3.amazonaws.com/gt7sp-prod/decal/32/10/61/4981557336797611032_1.png)
 ![](https://steemitimages.com/640x0/https://eu.battle.net/forums/static/images/game-logos/game-logo-wow.png)
 ## Crea tu personaje
 Al principio del juego tendremos un gran dilema: Alianza o bien Horda, la rivalidad de toda la vida. Elegir uno u otro es más cuestión de estética, así que simplemente elige por convicciones.
