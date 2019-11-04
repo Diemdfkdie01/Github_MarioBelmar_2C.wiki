@@ -1,5 +1,6 @@
 Welcome to the Github_MarioBelmar_2C wiki!
 # Blizzard Entertainment
+![](https://i.imgur.com/kLdd5uNg.jpg)
 ## World of Warcraft
 
 | Expansión     | Año       |
