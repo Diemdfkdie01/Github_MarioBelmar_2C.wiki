@@ -25,7 +25,7 @@ Arenas de combate y PvP: podrás realizar duelos de amistad o incluso a muerte c
 
 
 
-## Orden de las expansiones
+## Orden de las expansiones y año de lanzamiento
 
 | Expansión     | Año       |
 | ------------- |:-------------:|
