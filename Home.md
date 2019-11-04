@@ -1,4 +1,5 @@
-![](https://steemitimages.com/640x0/https://eu.battle.net/forums/static/images/game-logos/game-logo-wow.png)
+![https://worldofwarcraft.com/es-es/](https://steemitimages.com/640x0/https://eu.battle.net/forums/static/images/game-logos/game-logo-wow.png)
+
 ## Crea tu personaje
 Al principio del juego tendremos un gran dilema: Alianza o bien Horda, la rivalidad de toda la vida. Elegir uno u otro es más cuestión de estética, así que simplemente elige por convicciones.
 
@@ -35,3 +36,4 @@ Arenas de combate y PvP: podrás realizar duelos de amistad o incluso a muerte c
 | Warlords of Draenor |  13 de noviembre de 2014     |
 | Legion |  30 de agosto de 2016    |
 | Battle for Azeroth |  14 de agosto de 2018   |
+
