@@ -22,6 +22,14 @@ Bandas: es casi lo mismo que las mazmorras pero en misiones mucho más complicad
 
 Arenas de combate y PvP: podrás realizar duelos de amistad o incluso a muerte con cualquier usuario para conseguir puntos de honor y así desbloquear habilidades exclusivas para tu personaje.
 
+## Roles dentro del juego.
+![](https://gamepedia.cursecdn.com/wowpedia/5/5a/Tank_icon.png?version=89c6cf1fbd2b683598e8788d74e4611b) Tanke
+
+![](https://gamepedia.cursecdn.com/wowpedia/2/27/Dps_icon.png?version=341f0d9fe4f6c9116c838e0d389e523f) Dps
+
+![](https://gamepedia.cursecdn.com/wowpedia/2/2a/Healer_icon.png?version=a29852471bc6a6132b7ec89addec1e7e) Healer
+
+## Clases dentro del juego
 
 
 
@@ -37,3 +45,4 @@ Arenas de combate y PvP: podrás realizar duelos de amistad o incluso a muerte c
 | Legion |  30 de agosto de 2016    |
 | Battle for Azeroth |  14 de agosto de 2018   |
 
+[Pagina siguiente}(Second)
