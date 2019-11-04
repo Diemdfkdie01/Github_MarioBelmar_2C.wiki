@@ -1,4 +1,5 @@
 Welcome to the Github_MarioBelmar_2C wiki!
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Blizzard_Entertainment_Logo.svg/341px-Blizzard_Entertainment_Logo.svg.png)
 # Blizzard Entertainment
 ![](https://steemitimages.com/640x0/https://eu.battle.net/forums/static/images/game-logos/game-logo-wow.png)
 
