@@ -1,3 +1,5 @@
+## Facciones
+
 ![](https://gamepedia.cursecdn.com/es_wowpedia/2/21/Alliance_15.png?version=44741668de790361a06ba9ce55f9abba) Ventormenta
 
 ![](https://gamepedia.cursecdn.com/es_wowpedia/2/21/Alliance_15.png?version=44741668de790361a06ba9ce55f9abba) Forjaz
