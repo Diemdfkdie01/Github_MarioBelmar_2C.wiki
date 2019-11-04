@@ -7,6 +7,11 @@ Con la elección de raza ya te estás posicionando con una u otra facción. Cada
 
 Para la elección de clase debes tener en cuenta tu estilo de juego o cómo deseas divertirte. Quizás para usuarios iniciados es mejor la elección del clásico guerrero por estar equilibrado, aunque si quieres ser popular y contar con muchos amigos puedes elegir el clérigo o el chamán, dado que hay menos unidades sobre el mundo.
 
+
+![](https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/styles/855/public/media/image/2017/04/world-warcraft-personaje.jpg?itok=xl_SClLz)
+
+
+
 | Expansión     | Año       |
 | ------------- |:-------------:|
 | The Burning Crusade     | 16 de enero de 2007 |
