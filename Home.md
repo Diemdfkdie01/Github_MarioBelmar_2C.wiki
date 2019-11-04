@@ -1,4 +1,4 @@
-[![Esto es un link](https://steemitimages.com/640x0/https://eu.battle.net/forums/static/images/game-logos/game-logo-wow.png)[dwq](https://worldofwarcraft.com/es-es/)
+[![Esto es un link](https://steemitimages.com/640x0/https://eu.battle.net/forums/static/images/game-logos/game-logo-wow.png)(https://euw.leagueoflegends.com/es/game-info/get-started/)
 
 ## Crea tu personaje
 Al principio del juego tendremos un gran dilema: Alianza o bien Horda, la rivalidad de toda la vida. Elegir uno u otro es más cuestión de estética, así que simplemente elige por convicciones.
